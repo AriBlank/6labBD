@@ -311,7 +311,25 @@ model promocode {
 }
 ```
 
-## Крок 10. Перевірка через Prisma Studio
+## Крок 10. Фіксація в Git
+
+Для подання в груповий репозиторій потрібні:
+
+- `prisma/schema.prisma`;
+- уся папка `prisma/migrations/` разом із `migration_lock.toml` (`0_init` і чотири міграції вище);
+- `migration-notes.md`;
+- папка `screenshots/` зі скріншотами Prisma Studio.
+
+```bash
+git status
+git add prisma screenshots migration-notes.md
+git commit -m "lab 6: prisma migrations, report, studio screenshots"
+git push
+```
+
+В репозиторії всі файли відображаються коректно, посилання на останній [коміт](78c2f5809ddbd557b0d5933638ac371123f57d87)
+
+## Крок 11. Перевірка через Prisma Studio
 
 Для перевірки ми запустили Prisma Studio:
 
@@ -345,21 +363,3 @@ Database schema is up to date!
 ```
 
 П'ять міграцій у папці: `0_init` і чотири міграції з цього звіту. Повідомлення про доступне оновлення Prisma до новішої версії в виводі пропущено, оновлення не виконувалось.
-
-## Крок 11. Фіксація в Git
-
-Для подання в груповий репозиторій потрібні:
-
-- `prisma/schema.prisma`;
-- уся папка `prisma/migrations/` разом із `migration_lock.toml` (`0_init` і чотири міграції вище);
-- `migration-notes.md`;
-- папка `screenshots/` зі скріншотами Prisma Studio.
-
-```bash
-git status
-git add prisma screenshots migration-notes.md
-git commit -m "lab 6: prisma migrations, report, studio screenshots"
-git push
-```
-
-В репозиторії всі файли відображаються коректно, посилання на останній [коміт](78c2f5809ddbd557b0d5933638ac371123f57d87)
